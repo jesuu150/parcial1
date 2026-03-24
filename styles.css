@@ -1,0 +1,92 @@
+*{
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --fuentes-letra: "Roboto", sans-serif;
+
+    
+}
+
+.contenedor{
+    font-family: var(--fuentes-letra);
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px, rgb(209, 213, 219) 0px 0px 0px 1px inset;
+    background-color: aliceblue;
+
+    margin-top: 100px;
+    margin-left: 80px;
+    margin-right: 80px;
+    border-radius: 8px;
+   
+
+    h1{
+        color: rgb(73, 42, 107);
+        margin-top: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    p{
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: 700;
+
+    }
+}
+
+.formulario{
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    padding: 30px;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    background-color: rgb(236, 239, 241);
+
+}
+
+.campo{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #d0d0d0;
+    display: flex;
+    justify-content: space-between;
+
+    
+   input{
+   border-radius: 5px;
+    width: 50%;
+   
+
+   }
+
+    
+   }
+
+#btnCalcular  {
+    background-color: rgb(90, 62, 169);
+    color: #d0d0d0;
+    width: 120px;
+    border-radius: 5px;
+}
+
+#btnLimpiar{
+    border-radius: 5px;
+     width: 100px;
+}
+
+.resultado{
+    text-align: center;
+    background-color:#d0d0d0;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 5px;
+
+}
+
+/* fin*/
